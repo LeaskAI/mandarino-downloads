@@ -11,9 +11,9 @@ This repository hosts product information, issue reports and downloadable Mandar
 
 ## Download
 
-Il pacchetto pubblico non è ancora disponibile. Quando pubblicato, sarà nella sezione **Releases**. Italiano e inglese sono inclusi nell’app. Le versioni future potranno avere condizioni di distribuzione e prezzi differenti, specificati prima del download.
+[Scarica Mandarino 2.1.1-preview per Windows x64](https://github.com/LeaskAI/mandarino-downloads/releases/download/v2.1.1-preview/Mandarino-2.1.1-preview-build21-Windows-x64-Setup.exe). Setup offline gratuito, con italiano e inglese inclusi. Le versioni future potranno avere condizioni e prezzi differenti, specificati prima del download.
 
-The public package is not available yet. Once published, it will appear under **Releases**. Italian and English are included in the app. Future versions may have different distribution terms and pricing, stated before download.
+[Download Mandarino 2.1.1-preview for Windows x64](https://github.com/LeaskAI/mandarino-downloads/releases/download/v2.1.1-preview/Mandarino-2.1.1-preview-build21-Windows-x64-Setup.exe). Free offline setup with Italian and English included. Future versions may have different terms and pricing disclosed before download.
 
 Il sito di presentazione attuale è [Mandarino](https://mandarino-file-tools.leask01.chatgpt.site). L’indirizzo verrà aggiornato se il sito sarà trasferito.
 
@@ -21,9 +21,9 @@ The current presentation website is [Mandarino](https://mandarino-file-tools.lea
 
 ## Windows
 
-Windows x64; consigliato Windows 11. Il pacchetto portatile include il runtime e gli strumenti necessari: estrai tutta la cartella prima di avviare `Mandarino.exe`.
+Windows 10/11 x64, consigliato Windows 11. Esegui il setup, scegli la lingua e avvia Mandarino dal menu Start. I componenti necessari sono inclusi per l’installazione offline.
 
-Windows x64; Windows 11 recommended. The portable package includes the required runtime and tools: extract the entire folder before running `Mandarino.exe`.
+Windows 10/11 x64, Windows 11 recommended. Run the setup, choose your language and launch Mandarino from the Start menu. Required components are included for offline installation.
 
 | Gesto / Gesture | Operazione / Action |
 | --- | --- |
@@ -68,3 +68,5 @@ When reporting a problem, include your Mandarino version, Windows version, file 
 Dalla 2.1.1-preview, le parti originali sono gratuite da usare con diritti riservati a Girolamo Gabriele Ingrassia. Le condizioni incluse in ciascun pacchetto si applicano alla relativa versione; i diritti già concessi sulle copie precedenti restano validi. I componenti di terze parti mantengono autori e licenze originali. Vedi [riconoscimenti](THIRD-PARTY-NOTICES.md).
 
 From 2.1.1-preview, original contributions are free to use with rights reserved by Girolamo Gabriele Ingrassia. The terms included in each package apply to that version; previously granted rights remain valid. Third-party components retain their original authors and licenses. See [acknowledgements](THIRD-PARTY-NOTICES.md).
+
+[Checksum SHA-256](https://github.com/LeaskAI/mandarino-downloads/releases/download/v2.1.1-preview/SHA256SUMS.txt) · [Sorgenti e materiali dei componenti / Component source materials](https://mandarino-file-tools.leask01.chatgpt.site/COMPONENT-SOURCES.txt)
